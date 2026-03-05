@@ -5,7 +5,7 @@ import axios from "axios";
 import { getAuthToken, logout, refreshAccessToken } from "./authService";
 
 const api = axios.create({
-  baseURL: "http://ec2-43-205-41-93.ap-south-1.compute.amazonaws.com:8080/api",
+  baseURL: "https://api.agrowmartindia.com/api",
   headers: {
     "Content-Type": "application/json",
   },
